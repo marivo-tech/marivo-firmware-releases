@@ -60,6 +60,67 @@
       }
     },
     {
+      "series": "sw-anchor-ultra",
+      "product": 1,
+      "format": "gps-bundle",
+      "hardware": "",
+      "version": "1.0.0",
+      "build": 0,
+      "checkpoint": false,
+      "channel": "test",
+      "published": "2026-12-01",
+      "components": [
+        {
+          "target": 3,
+          "name": "gps-deploy-stow-driver",
+          "version": "207",
+          "url": "https://github.com/marivo-tech/marivo-firmware-releases/releases/download/sw-anchor-ultra-v1.0.0-b0/gps-deploy-stow-driver-207.gpsfw",
+          "size": 28876,
+          "sha256": "513989eeac2f805fa7af2e9f0e4d645750837faf425d9e5d1978b012c08f1d30"
+        },
+        {
+          "target": 4,
+          "name": "gps-steer-elevating-driver",
+          "version": "86",
+          "url": "https://github.com/marivo-tech/marivo-firmware-releases/releases/download/sw-anchor-ultra-v1.0.0-b0/gps-steer-elevating-driver-86.gpsfw",
+          "size": 64741,
+          "sha256": "8bdcc4e7dcc24e6faf7d32b3a5830b153c13550c721cec1ec6bfb94f567cebcc"
+        },
+        {
+          "target": 5,
+          "name": "gps-key-led",
+          "version": "2",
+          "url": "https://github.com/marivo-tech/marivo-firmware-releases/releases/download/sw-anchor-ultra-v1.0.0-b0/gps-key-led-2.gpsfw",
+          "size": 12612,
+          "sha256": "02ac03243779f4cc6f312b8222c750fe92647572afde66c126d8701930f7480e"
+        },
+        {
+          "target": 2,
+          "name": "gps-main-ctrl-rtt",
+          "version": "5",
+          "url": "https://github.com/marivo-tech/marivo-firmware-releases/releases/download/sw-anchor-ultra-v1.0.0-b0/gps-main-ctrl-rtt-5.gpsfw",
+          "size": 202877,
+          "sha256": "2eef017b68c3661ab35015d884e7e6d279d4a68e449d25503590f79ff9fa2898"
+        },
+        {
+          "target": 1,
+          "name": "gps-ble-esp",
+          "version": "2",
+          "url": "https://github.com/marivo-tech/marivo-firmware-releases/releases/download/sw-anchor-ultra-v1.0.0-b0/gps-ble-esp-2.gpsfw",
+          "size": 373006,
+          "sha256": "5cf716e04edcfba35691500c9304fe4a282be5a1c6027e4e20e9d4de65b88ce7"
+        }
+      ],
+      "notes": {
+        "zh": "Ultra 第一个整机版本（测试）：电源板 207、运动板 86、灯板 2、主控 5、蓝牙模块 2。主控 5 在工程模式的遥测里新增 prop_throttle（下发给推进控制器的油门百分比，停机为 0）。",
+        "en": "First Ultra whole-machine version (test): power board 207, motion board 86, light board 2, main controller 5, Bluetooth module 2. Main controller 5 adds the engineering telemetry item prop_throttle (throttle % sent to the propulsion controller, 0 while stopped)."
+      },
+      "caution": {
+        "zh": "更新约 15 分钟。期间不要按马达电源键、不要断开电池，手机放在马达旁边，不要离开更新页面。开始前让收放、升降和转向都停下来。电源板给整机供电，刷电源板时断电可能需要返厂维修。",
+        "en": "The update takes about 15 minutes. Do not press the motor's power key or disconnect the battery; keep the phone next to the motor and stay on the update page. Stop deploy/stow, lift and steering before starting. The power board supplies the whole motor: losing power while it is being updated may require a factory repair."
+      }
+    },
+    {
       "series": "sw-shallow-anchor",
       "product": 2,
       "target": "ch582",
