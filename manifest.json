@@ -51,8 +51,8 @@
         }
       ],
       "notes": {
-        "zh": "转向电源板 7（测试版）：增强老版本硬件霍尔信号抗干扰能力（拉满 TMR2 硬件数字滤波、统一 2 ms 消抖、丢弃瞬态毛刺），降低大电流工况下 0x1006 / 0x1101 误报；修复按灯板开关软重启无法解除 0x1101 故障锁死的问题。其余模块与 2.1.0 一致。",
-        "en": "Steering power board 7 (test): hardened Hall sensor glitch rejection for earlier hardware revisions (max TMR2 digital filter, unified 2 ms debounce, transient glitch rejection) to prevent false 0x1006 / 0x1101 trips under heavy load; soft power-cycling via the light-board switch now clears 0x1101 escalation locks. Other components unchanged from 2.1.0."
+        "zh": "增加稳定性。",
+        "en": "Improved stability."
       },
       "caution": {
         "zh": "本次仅更新转向电源板（约 2 分钟）。期间不要按马达电源键、不要断开电池，手机放在马达旁边、不要离开升级页面。电源板控制整机供电，刷电源板时断电可能需要返厂维修。",
